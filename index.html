@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore sarees and suits from Tina Collections.">
+<title>Tina Collections | Sarees &amp; Suits</title>
+<link rel="stylesheet" href="style.css?v=2">
+<script src="shop.js" defer></script>
+</head>
+<body>
+<header class="header">
+  <a href="#" class="brand"><img src="assets/logo.png" alt="Tina Collections" width="225" height="44"></a>
+  <nav aria-label="Collections"><a href="#collection" data-category="Sarees">Sarees</a><a href="#collection" data-category="Suits">Suits</a></nav>
+  <a class="search-link" href="#collection"><span class="lens" aria-hidden="true"></span>Search</a>
+</header>
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <h1>Made to <br class="desktop">be worn.</h1>
+      <p>Sarees and suits for everyday<br class="desktop"> and occasion wear.</p>
+      <a class="button" href="#collection">Explore the collection</a>
+    </div>
+    <img src="assets/hero.webp" alt="Forest green silk saree with a flowing gold-trimmed pallu" fetchpriority="high">
+  </section>
+  <section class="collection" id="collection">
+    <div class="collection-heading"><h2>The collection</h2><div class="filters" role="group" aria-label="Product category"><button data-filter="All" aria-pressed="true">All</button><button data-filter="Sarees" aria-pressed="false">Sarees</button><button data-filter="Suits" aria-pressed="false">Suits</button></div></div>
+    <label class="search"><span class="lens" aria-hidden="true"></span><input type="search" placeholder="Search by name, colour or fabric" aria-label="Search products"></label>
+    <div id="products" class="products"></div>
+    <p id="empty" class="empty" hidden>No pieces match your search.</p>
+    <div id="results" class="sr-only" role="status"></div>
+  </section>
+</main>
+<footer><a class="brand" href="#"><img src="assets/logo.png" alt="Tina Collections" width="190" height="37"></a><p>Storefront preview · Sample products and prices</p></footer>
+<dialog id="detail" aria-labelledby="product-name">
+  <div class="detail-layout">
+    <header class="detail-header"><h2 id="product-name"></h2><form method="dialog"><button class="close" aria-label="Close product details">×</button></form></header>
+    <div class="detail-content">
+      <div class="gallery" tabindex="0" aria-label="Product photos. Swipe or use left and right arrow keys."></div>
+      <div class="gallery-controls"><button type="button" class="prev" aria-label="Previous photo">‹</button><span class="photo-status" aria-live="polite"></span><button type="button" class="next" aria-label="Next photo">›</button></div>
+      <div class="product-info"><p class="detail-price"></p><p class="description"></p><fieldset class="sizes"><legend>Select size</legend><div></div></fieldset></div>
+    </div>
+    <div class="buy-area"><button class="button buy" type="button">Buy on WhatsApp</button><div class="message" role="status" hidden></div></div>
+  </div>
+</dialog>
+</body>
+</html>
